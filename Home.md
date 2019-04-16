@@ -20,3 +20,4 @@ Sugestões de ferramentas para a equipe de manutenção:
 
 * https://desktop.github.com/
 * https://atom.io/ ou velho https://textpad.com/ 
+* https://github.com/kripken/sql.js/
